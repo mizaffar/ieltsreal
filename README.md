@@ -1,2 +1,2 @@
 # ieltsreal
-This is IELTS test plce
+This is IELTS test place
